@@ -3,7 +3,7 @@
   "latest_version": "2.1.1",
   "release_date": "2026-11-30",
   "changelog": "- Sửa lỗi dịch đè chữ, cải tiến tốc độ dịch, cải tiến AI thông minh - Fix lỗi không dịch 1 số nút",
-  "installer_url": "https://github.com/phuongbg-design/nx-vn-updates/releases/download/2.1.1/NX_VN_Setup_v2.1.1.exe",
-  "installer_sha256": "718f082fd945a9213acec0fba15253da2d103149f1e085d19222664d14331582",
+  "installer_url": "https://github.com/phuongbg-design/nx-vn-updates/releases/download/2.1.2/NX_VN_Setup_v2.1.2.exe",
+  "installer_sha256": "059ba2a272da2eac33ca14f5ba4014903852746db73558e5b6defe88a56d5cfa",
   "files": []
 }
